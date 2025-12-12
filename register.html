@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=============== FAVICON ===============-->
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+    <!--=============== REMIXICON ===============-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <title>Register - TITAN FORGE</title>
+</head>
+
+<body>
+    <section class="register section">
+        <div class="register__container container">
+
+            <div class="register__img-bg">
+                <img src="assets/img/register-img.png" alt="Titan Forge Gym" class="register__img">
+            </div>
+
+            <div class="register__content">
+                <div class="register__header">
+                    <a href="index.html" class="register__back">
+                        <i class="ri-arrow-left-line"></i> Back to Base
+                    </a>
+                    <div class="register__titles">
+                        <h1 class="section__title-border">JOIN THE</h1>
+                        <h1 class="section__title">LEGION</h1>
+                    </div>
+                    <p class="register__description">Initialize your transformation protocol.</p>
+                </div>
+
+                <form action="" class="register__form" id="reg-form">
+                    <div class="register__group">
+                        <label class="register__label">Full Name</label>
+                        <input type="text" placeholder="John Doe" class="register__input" required>
+                    </div>
+
+                    <div class="register__group">
+                        <label class="register__label">Email Address</label>
+                        <input type="email" placeholder="email@domain.com" class="register__input" required>
+                    </div>
+
+                    <div class="register__grid">
+                        <div class="register__group">
+                            <label class="register__label">Age</label>
+                            <input type="number" placeholder="25" class="register__input" required>
+                        </div>
+                        <div class="register__group">
+                            <label class="register__label">Gender</label>
+                            <select class="register__input">
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="register__group">
+                        <label class="register__label">Primary Goal</label>
+                        <select class="register__input">
+                            <option value="hypertrophy">Hypertrophy (Muscle Gain)</option>
+                            <option value="strength">Strength & Power</option>
+                            <option value="endurance">Endurance & Cardio</option>
+                            <option value="fat_loss">Fat Loss & Definition</option>
+                        </select>
+                    </div>
+
+                    <div class="register__group">
+                        <label class="register__label">Select Tier</label>
+                        <select class="register__input" id="tier-select">
+                            <option value="iron">IRON TIER ($120)</option>
+                            <option value="steel">STEEL TIER ($240)</option>
+                            <option value="titanium">TITANIUM TIER ($420)</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="button button__flex register__button">
+                        CONFIRM ENROLLMENT <i class="ri-arrow-right-line"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

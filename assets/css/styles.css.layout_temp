@@ -1,0 +1,50 @@
+/* Registration Page Layout Refinements */
+.register__container {
+    max-width: 1024px;
+    display: grid;
+    gap: 3rem;
+}
+
+@media screen and (min-width: 768px) {
+    .register__container {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+    }
+}
+
+.register__img-bg {
+    width: 100%;
+    height: 100%; /* Fill the grid cell */
+    min-height: 400px;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--first-color-alt);
+    display: none; /* Hidden on small mobile */
+}
+
+@media screen and (min-width: 768px) {
+    .register__img-bg {
+        display: block;
+    }
+}
+
+.register__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Enhancing Content Spacing/Centering */
+.register__content {
+    margin: 0 auto; /* Center if flex items behave oddly */
+    width: 100%;
+}
+
+.register__form {
+    row-gap: 2.5rem; /* Increased spacing */
+}
+
+.register__group {
+    margin-bottom: 0.5rem;
+}

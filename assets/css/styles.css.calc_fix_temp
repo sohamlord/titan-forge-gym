@@ -1,0 +1,6 @@
+/* Fix Calculate Image Size on Desktop */
+@media screen and (min-width: 1024px) {
+  .calculate__img {
+    width: 350px; /* Increased from 200px default */
+  }
+}
